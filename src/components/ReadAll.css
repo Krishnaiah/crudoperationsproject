@@ -1,0 +1,66 @@
+
+
+/* Table container */
+table {
+  width: 90%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Table header */
+thead tr {
+  background-color: #007bff;
+  color: white;
+  text-align: left;
+}
+
+thead td {
+  padding: 12px 16px;
+  font-weight: bold;
+}
+
+/* Table rows */
+tbody td {
+  padding: 12px 16px;
+  border-top: 1px solid #ddd;
+}
+
+/* Row hover effect */
+tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Action links */
+table a {
+  padding: 6px 12px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+table a:hover {
+  background-color: #0056b3;
+}
+
+/* Create button link */
+.create-link {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+  padding: 10px 16px;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.create-link:hover {
+  background-color: #218838;
+}
